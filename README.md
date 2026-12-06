@@ -169,6 +169,23 @@ RelaxPlay Pro features Sudoku together with Solitaire, Mahjong, FreeCell, Spider
 
 ---
 
+## 🌿 Puzzle Fern
+
+**Website**
+
+https://puzzlefern.com/killer-sudoku/
+
+### Highlights
+
+- Free browser Killer Sudoku & 24 deterministic logic puzzles (Nonogram, Hashi, Suguru, Nurikabe, Slitherlink)
+- No registration, no popups, zero ads
+- Combinatorics-verified strategy guides & cage-sum helpers
+- Instant desktop & mobile play with local progress saves
+
+Puzzle Fern offers deterministic, human-solvable Killer Sudoku and grid logic puzzles with step-by-step solving guides.
+
+---
+
 # How to Play
 
 1. Fill every empty square with a number from **1 to 9**.
